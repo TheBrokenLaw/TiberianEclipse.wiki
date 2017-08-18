@@ -1,4 +1,4 @@
-[Tiberium](http://cnc.wikia.com/wiki/Tiberium)is an odd and completely alien substance. Introduced into the environment via meteorite, this material rapidly spreads. Drawing minerals and nutrients from the ground, Tiberium manifests as pod-like growths, with smaller clusters of crystals within. 
+[Tiberium](http://cnc.wikia.com/wiki/Tiberium) is an odd and completely alien substance. Introduced into the environment via meteorite, this material rapidly spreads. Drawing minerals and nutrients from the ground, Tiberium manifests as pod-like growths, with smaller clusters of crystals within. 
 
 Though mildy radioactive, Tiberium is an excellent source of raw materials. As it gathers materials from the ground to expand, it binds these materials and an unknown element together within its crystals. High quantities of metallic elements are held within the crystals, needing only to be refined to produce large amounts of workable material. 
 
